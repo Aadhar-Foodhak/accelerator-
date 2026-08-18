@@ -1,0 +1,18 @@
+{
+  "phase": "splash",
+  "currentAct": 1,
+  "currentDay": 1,
+  "completedScenes": [],
+  "trust": {
+    "investor": 50,
+    "operator": 50,
+    "batch-partner": 50
+  },
+  "sceneMemory": [],
+  "onboardingStep": 0,
+  "founderMood": null,
+  "crisisEvents": [],
+  "debateVerdict": null,
+  "consecutiveMissedCommits": 0,
+  "cohortSeed": 0
+}
